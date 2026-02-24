@@ -1,0 +1,9 @@
+title: The Moon Explorer
+description: A website dedicated to Earth's Moon
+baseurl: "" # Leave empty if hosting on GitHub Pages as username.github.io
+url: "https://username.github.io" # Replace with your GitHub Pages URL
+
+# Jekyll settings
+theme: minima
+plugins:
+  - jekyll-feed
